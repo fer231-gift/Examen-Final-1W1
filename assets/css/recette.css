@@ -1,0 +1,107 @@
+@font-face{
+    font-family: "Montserrat";
+    src: url(../fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+    font-size: lamp(3rem, 0.2308rem + 9.8462vw, 7rem);
+} 
+
+
+.recette__figure{
+    display: block;
+    justify-content: flex-start;
+    max-width: 100%;
+    align-items: start;
+} 
+
+
+
+
+.dynapuff {
+    font-family: "DynaPuff", system-ui;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "width" 100;
+}
+ 
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+
+ 
+/* (change les valeurs) */
+ 
+.recette__image{
+    flex-grow: 1;
+    flex-shrink:1;
+
+}
+ 
+.recette__div{
+    flex-grow: 1;
+    flex-shrink:1;
+}
+ 
+
+
+.recette {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px;
+}
+
+.recette__image {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 300px;
+     border: 2px solid grey;
+     border-radius: 5px;
+}
+ 
+  
+ 
+.recette:nth-of-type(odd) .recette__image {
+    order: -1;
+    rotate: -5deg;
+}
+ 
+.recette:nth-of-type(even) .recette__image {
+    justify-items: end;
+    rotate: 5deg;
+} 
+
+.recette__image:hover{
+    rotate: 0;
+}
+
+.recette__image
+
+.recette__div:nth-of-type(odd) {
+    order: 1;
+    flex-basis: 20%;
+    line-height: 30px;
+}
+
+.recette__div:nth-of-type(even) {
+    order: 1;
+    flex-basis: 100%;
+    line-height: 30px;
+}
+
+.recette__img,.recette__figure img {
+    width: 100%;
+   
+}
+.recette__img,.recette__figure img {
+    width: 100%;
+    display: block;
+}
+
+.recette__figcaption{
+    justify-content: center;
+}
